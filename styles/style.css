@@ -1,0 +1,290 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+}
+
+.container {
+    max-width: 1140px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+body {
+background: #f9f9f9;
+}
+
+.header-container {
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+}
+
+.header-list {
+display: flex;
+gap: 120px;
+}
+
+.header {
+background: #2d2d2d;
+
+}
+
+.header-link {
+font-family: 'Quicksand';
+font-weight: 500;
+font-size: 20px;
+line-height: 375%;
+color: #fff;
+opacity: 0.5;
+transition: 300ms;
+}
+
+.header-link-img {
+display: flex;
+gap: 40px;
+}
+
+.header-link:hover {
+opacity: 1;
+}
+
+.intro {
+background: url(../images/Rectangle\ 14.jpg) no-repeat bottom /cover;
+height: 731px;
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+gap: 100px;
+}
+
+.intro-title {
+font-family: 'Quicksand';
+font-weight: 500;
+font-size: 96px;
+line-height: 78%;
+color: #fff;
+}
+
+.intro-link {
+border-radius: 12px;
+width: 199px;
+height: 75px;
+background: #fff;
+display: flex;
+justify-content: center;
+align-items: center;
+font-family: 'Quicksand';
+font-weight: 700;
+font-size: 20px;
+line-height: 375%;
+color: #000;
+}
+
+.perfume-title {
+font-family: 'Quicksand';
+font-weight: 700;
+font-size: 40px;
+line-height: 187%;
+color: #303030;
+display: flex;
+justify-content: center;
+margin-top: 100px;
+}
+
+.perfume-paragraph{
+font-family: 'Quicksand';
+font-weight: 500;
+font-size: 20px;
+line-height: 200%;
+text-align: center;
+color: #303030;
+}
+
+
+
+
+.perfumery-title {
+font-family: 'Quicksand';
+font-weight: 700;
+font-size: 40px;
+line-height: 187%;
+color: #303030;
+margin-top: 100px;
+text-align: center;
+}
+
+.perfumery-left-title {
+font-family: 'Quicksand';
+font-weight: 600;
+font-size: 32px;
+line-height: 94%;
+color: #303030;
+margin-top: 80px;
+word-wrap: break-word;
+max-width: 555px;
+width: 100%;
+}
+
+.perfumery-left-paragraph {
+font-family: 'Quicksand';
+font-weight: 500;
+font-size: 20px;
+line-height: 150%;
+color: #303030;
+margin-top: 37px;
+max-width: 459px;
+width: 100%;
+word-wrap: break-word;
+}
+
+.perfumery-link {
+font-family: 'Quicksand';
+font-weight: 700;
+font-size: 20px;
+line-height: 375%;
+color: #fff;
+border-radius: 12px;
+width: 160px;
+height: 75px;
+background: #000;
+margin-top: 80px;
+display: flex;
+justify-content: center;
+}
+
+.perfumery-box {
+display: flex;
+justify-content: space-between;
+}
+
+.perfumery-right-img {
+margin-top: 80px;
+}
+
+.second-left-title {
+font-family: 'Quicksand';
+font-weight: 600;
+font-size: 32px;
+line-height: 94%;
+color: #303030;
+margin-top: 100px;
+word-wrap: break-word;
+max-width: 555px;
+width: 100%;
+}
+
+.second-left-paragraph {
+font-family: 'Quicksand';
+font-weight: 500;
+font-size: 20px;
+line-height: 150%;
+color: #303030;
+margin-top: 40px;
+max-width: 459px;
+width: 100%;
+word-wrap: break-word;
+}
+
+.second-perfumery-link {
+font-family: 'Quicksand';
+font-weight: 700;
+font-size: 20px;
+line-height: 375%;
+color: #fff;
+border-radius: 12px;
+width: 160px;
+height: 75px;
+background: #000;
+margin-top: 80px;
+display: flex;
+justify-content: center;
+}
+
+.second-box {
+display: flex;
+justify-content: space-between;
+}
+
+.second-right-img {
+margin-top: 100px;
+}
+
+.footer {
+box-shadow: 0 -4px 20px 0 rgba(0, 0, 0, 0.25);
+background: #2d2d2d;
+margin-top: 129px;
+padding: 70px 0;
+display: flex;
+}
+
+
+@media (max-width: 1140px) {
+ .perfumery-right-img {
+width: 100%;
+}
+ .second-right-img {
+width: 100%;
+}
+}
+
+@media (max-width: 800px) {
+
+    .perfumery-box {
+        flex-direction: column;
+        align-items: center;
+        gap: 50px;
+    }
+    .second-box {
+        flex-direction: column;
+        align-items: center;
+        gap: 50px;
+    }
+}
+
+@media (max-width: 620px) {
+.header-container {
+    flex-direction: column;
+    gap: 20px;
+}
+.perfume-paragraph {
+text-align: center;
+}
+.perfumery-left-paragraph {
+    text-align: center;
+}
+.second-left-paragraph {
+
+    text-align: center;}
+}
+
+.second-left-title {
+    text-align: center;
+}
+
+.second-perfumery-link {
+justify-content: center;
+}
+
+@media (max-width: 400px) {
+    .header-list {
+        gap: 20px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .intro-title {
+    
+        font-size: 64px;
+    }
+}
